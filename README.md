@@ -1,2 +1,3 @@
-# prime-ml-project-85my
+# Prime Ml Project 85My
+
 A repository to test GitHub automation for issue management.
